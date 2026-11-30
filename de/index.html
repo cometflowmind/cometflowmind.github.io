@@ -31,10 +31,19 @@
 
   <p class="compat">Funktioniert auf neueren Android-Handys und iPhones mit integrierter KI. Auf jedem anderen Handy kannst du das, was du schreibst, trotzdem selbst mit einem Fingertipp in Aufgaben aufteilen.</p>
 
-  <figure class="preview">
-    <img src="../img/dump.webp" width="540" height="960" alt="Ein Gedankenwirrwarr, in die App getippt: ein tropfender Küchenhahn, ein Reisepass zum Verlängern, eine Zahnreinigung, Sommerfotos zum Sortieren.">
-    <img src="../img/tasks.webp" width="540" height="960" alt="Dieselben Gedanken als übersichtliche Aufgaben, gruppiert unter Zuhause, Besorgungen und Persönliches, bereit zur Überprüfung.">
-  </figure>
+  <div class="shots">
+    <input type="radio" name="shots" id="shot-android" checked><label for="shot-android">Android</label>
+    <input type="radio" name="shots" id="shot-iphone"><label for="shot-iphone">iPhone</label>
+    <figure class="preview android">
+      <img src="../img/dump.webp" width="540" height="960" alt="Ein Gedankenwirrwarr, in die App getippt: ein tropfender Küchenhahn, ein Reisepass zum Verlängern, eine Zahnreinigung, Sommerfotos zum Sortieren.">
+      <img src="../img/tasks.webp" width="540" height="960" alt="Dieselben Gedanken als übersichtliche Aufgaben, gruppiert unter Zuhause, Besorgungen und Persönliches, bereit zur Überprüfung.">
+    </figure>
+    <figure class="preview iphone">
+      <img loading="lazy" src="../img/ios-dump.webp" width="540" height="960" alt="Ein Gedankenwirrwarr, in die App getippt: ein tropfender Küchenhahn, ein Reisepass zum Verlängern, eine Zahnreinigung, Sommerfotos zum Sortieren.">
+      <img loading="lazy" src="../img/ios-tasks.webp" width="540" height="960" alt="Dieselben Gedanken als übersichtliche Aufgaben, gruppiert unter Zuhause, Besorgungen und Persönliches, bereit zur Überprüfung.">
+    </figure>
+    <script>if (/iPhone|iPad/.test(navigator.userAgent)) document.getElementById("shot-iphone").checked = true;</script>
+  </div>
 
   <h2>Probier die Beta-Version aus</h2>
   <div class="betas">

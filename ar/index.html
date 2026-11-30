@@ -31,10 +31,19 @@
 
   <p class="compat">يعمل التطبيق على أحدث هواتف Android وiPhone المزودة بتقنية الذكاء الاصطناعي المدمجة. أما على أي هاتف آخر، فلا يزال بإمكانك تقسيم ما تكتبه إلى مهام بنفسك بنقرة واحدة.</p>
 
-  <figure class="preview">
-    <img src="../img/dump.webp" width="540" height="960" alt="قائمة الأفكار التي تمت كتابتها في التطبيق: صنبور مطبخ يسرب الماء، جواز سفر يحتاج إلى التجديد، تنظيف أسنان عند طبيب الأسنان، صور صيفية تحتاج إلى فرز.">
-    <img src="../img/tasks.webp" width="540" height="960" alt="تحولت نفس الأفكار العشوائية إلى مهام منظمة، تم تجميعها تحت فئات «المنزل» و«المهمات» و«الشؤون الشخصية»، وجاهزة للمراجعة.">
-  </figure>
+  <div class="shots">
+    <input type="radio" name="shots" id="shot-android" checked><label for="shot-android">Android</label>
+    <input type="radio" name="shots" id="shot-iphone"><label for="shot-iphone">iPhone</label>
+    <figure class="preview android">
+      <img src="../img/dump.webp" width="540" height="960" alt="قائمة الأفكار التي تمت كتابتها في التطبيق: صنبور مطبخ يسرب الماء، جواز سفر يحتاج إلى التجديد، تنظيف أسنان عند طبيب الأسنان، صور صيفية تحتاج إلى فرز.">
+      <img src="../img/tasks.webp" width="540" height="960" alt="تحولت نفس الأفكار العشوائية إلى مهام منظمة، تم تجميعها تحت فئات «المنزل» و«المهمات» و«الشؤون الشخصية»، وجاهزة للمراجعة.">
+    </figure>
+    <figure class="preview iphone">
+      <img loading="lazy" src="../img/ios-dump.webp" width="540" height="960" alt="قائمة الأفكار التي تمت كتابتها في التطبيق: صنبور مطبخ يسرب الماء، جواز سفر يحتاج إلى التجديد، تنظيف أسنان عند طبيب الأسنان، صور صيفية تحتاج إلى فرز.">
+      <img loading="lazy" src="../img/ios-tasks.webp" width="540" height="960" alt="تحولت نفس الأفكار العشوائية إلى مهام منظمة، تم تجميعها تحت فئات «المنزل» و«المهمات» و«الشؤون الشخصية»، وجاهزة للمراجعة.">
+    </figure>
+    <script>if (/iPhone|iPad/.test(navigator.userAgent)) document.getElementById("shot-iphone").checked = true;</script>
+  </div>
 
   <h2>جرب الإصدار التجريبي</h2>
   <div class="betas">

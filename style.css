@@ -76,7 +76,14 @@ footer a { color: var(--muted); }
 }
 .store:hover, .store:focus-visible { opacity: .9; }
 .compat { color: var(--muted); }
-.preview { display: flex; gap: 1rem; justify-content: center; margin: 2rem 0; }
+.shots { text-align: center; margin: 2rem 0; }
+.shots input { position: absolute; opacity: 0; pointer-events: none; }
+.shots label { display: inline-block; padding: .35rem 1rem; margin: 0 .15rem; border: 1px solid var(--rule); border-radius: 999px; cursor: pointer; font-size: .95rem; color: var(--muted); }
+.shots input:checked + label { background: var(--card); border-color: currentColor; color: inherit; font-weight: 600; }
+.shots input:focus-visible + label { outline: 2px solid currentColor; outline-offset: 2px; }
+.preview { display: flex; gap: 1rem; justify-content: center; margin: 1rem 0 0; }
+.preview.iphone, #shot-iphone:checked ~ .preview.android { display: none; }
+#shot-iphone:checked ~ .preview.iphone { display: flex; }
 .preview img { width: calc(50% - .5rem); max-width: 260px; height: auto; border-radius: 16px; border: 1px solid var(--rule); }
 .betas { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin: 1rem 0; }
 .beta { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 1rem 1.25rem; }
