@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="72" height="72">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2B1873"/>
+      <stop offset="1" stop-color="#081639"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="66" cy="42" r="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6D4AFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6D4AFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tailA" x1="18" y1="60" x2="66" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3FD6FF" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#3FD6FF"/>
+      <stop offset="1" stop-color="#E8FAFF"/>
+    </linearGradient>
+    <linearGradient id="tailB" x1="24" y1="82" x2="66" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9B7BFF" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#9B7BFF"/>
+      <stop offset="1" stop-color="#F1EBFF"/>
+    </linearGradient>
+    <linearGradient id="tailC" x1="44" y1="90" x2="66" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF6FB5" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#FF6FB5"/>
+      <stop offset="1" stop-color="#FFEAF4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="66" cy="42" r="15" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF4D6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFF4D6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <clipPath id="r"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath>
+  <g clip-path="url(#r)">
+  <g id="background">
+    <rect width="108" height="108" fill="url(#sky)"/>
+    <rect width="108" height="108" fill="url(#halo)"/>
+    <circle cx="34" cy="34" r="0.9" fill="#FFFFFF" fill-opacity="0.7"/>
+    <circle cx="80" cy="70" r="0.7" fill="#FFFFFF" fill-opacity="0.5"/>
+    <circle cx="44" cy="26" r="0.6" fill="#FFFFFF" fill-opacity="0.5"/>
+  </g>
+
+  <g id="foreground">
+    <!-- Three scattered thoughts flowing into one clear point: tapered tails fanning from the head -->
+    <path d="M67,41 C62,54 52,74 44,90 C58,76 67,60 72.5,45 Z" fill="url(#tailC)"/>
+    <path d="M61,38 C52,46 38,62 24,82 C42,68 56,56 71,46 Z" fill="url(#tailB)"/>
+    <path d="M66,35 C52,33 34,41 18,60 C36,50 50,46 63,47 Z" fill="url(#tailA)"/>
+    <circle cx="66" cy="42" r="15" fill="url(#glow)"/>
+    <circle cx="66" cy="42" r="7" fill="#FFFFFF"/>
+  </g>
+  </g>
+</svg>
